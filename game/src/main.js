@@ -99,6 +99,7 @@ function runGame() {
   document.getElementById('start-button').addEventListener('click', () => pressKey('ENTER'));
   document.getElementById('again-button').addEventListener('click', () => pressKey('ENTER'));
   document.getElementById('next-button').addEventListener('click', () => pressKey('ENTER'));
+  document.getElementById('erase-button').addEventListener('click', () => pressKey('BACKSPACE'));
   document.getElementById('grow-button').addEventListener('click', () => pressKey('ENTER'));
   document.getElementById('hint-button').addEventListener('click', () => pressKey('HINT'));
   document.getElementById('melt-button').addEventListener('click', () => pressKey('MELT'));

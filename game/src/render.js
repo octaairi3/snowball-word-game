@@ -11,7 +11,7 @@ const KEY_ROWS = ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM'];
 
 /** The snowball's diameter in pixels for a word of this length. */
 function ballSize(length) {
-  return 34 + (length - 3) * 11;
+  return 30 + (length - 3) * 10;
 }
 
 function chainTrailHtml(chain, markCurrent) {
@@ -91,21 +91,6 @@ export function createRenderer(documentRef) {
       }
       keyboard.appendChild(rowEl);
     }
-    const actionRow = documentRef.createElement('div');
-    actionRow.className = 'key-row';
-    const erase = documentRef.createElement('button');
-    erase.type = 'button';
-    erase.className = 'key wide';
-    erase.textContent = '⌫ Erase';
-    erase.addEventListener('click', () => onKey('BACKSPACE'));
-    const grow = documentRef.createElement('button');
-    grow.type = 'button';
-    grow.className = 'key wide';
-    grow.textContent = 'Grow ⏎';
-    grow.addEventListener('click', () => onKey('ENTER'));
-    actionRow.appendChild(erase);
-    actionRow.appendChild(grow);
-    keyboard.appendChild(actionRow);
   }
 
   function drawHud(state, best) {
