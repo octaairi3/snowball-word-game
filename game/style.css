@@ -15,7 +15,7 @@ html, body {
 #app {
   max-width: 1280px;
   margin: 0 auto;
-  padding: 18px 22px 26px;
+  padding: 12px 22px 16px;
 }
 
 #topbar {
@@ -39,7 +39,7 @@ html, body {
 
 #brand h1 {
   margin: 0;
-  font-size: 34px;
+  font-size: 30px;
   letter-spacing: 3px;
   line-height: 1;
 }
@@ -67,7 +67,7 @@ html, body {
   display: grid;
   grid-template-columns: 330px 1fr;
   gap: 18px;
-  margin-top: 18px;
+  margin-top: 12px;
   align-items: start;
 }
 
@@ -79,25 +79,25 @@ html, body {
   background: #16223d;
   border: 1px solid #2b3d63;
   border-radius: 16px;
-  padding: 20px 22px;
+  padding: 16px 20px;
 }
 
 #howto h2 { margin: 0 0 10px; font-size: 22px; }
-#howto p { font-size: 16.5px; line-height: 1.45; color: #d7e2f8; }
+#howto p { font-size: 15.5px; line-height: 1.4; color: #d7e2f8; }
 #howto strong { color: #ffffff; }
 
 .example-label { color: #a9badd; margin-bottom: 6px; }
-.example-chain { font-size: 19px; font-weight: 700; letter-spacing: 1px; }
+.example-chain { font-size: 16px; line-height: 1.5; font-weight: 700; letter-spacing: 1px; }
 .example-chain b { color: #ffc94d; }
 
-#board { min-height: 560px; text-align: center; }
+#board { min-height: 520px; text-align: center; }
 
 .screen[hidden] { display: none; }
 
 .big-title {
-  font-size: 64px;
+  font-size: 56px;
   letter-spacing: 6px;
-  margin: 26px 0 8px;
+  margin: 16px 0 6px;
 }
 
 .tagline { font-size: 21px; line-height: 1.5; color: #d7e2f8; }
@@ -111,8 +111,8 @@ html, body {
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
-  margin: 14px 0;
-  min-height: 38px;
+  margin: 8px 0;
+  min-height: 34px;
 }
 
 .chain-word {
@@ -132,8 +132,8 @@ html, body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
-  margin-top: 8px;
+  gap: 8px;
+  margin-top: 4px;
 }
 
 #snowball {
@@ -151,15 +151,15 @@ html, body {
 }
 
 .tile {
-  width: 56px;
-  height: 64px;
+  width: 50px;
+  height: 56px;
   display: grid;
   place-items: center;
   background: #eaf1ff;
   color: #12203c;
   border: 2px solid #b9cdef;
   border-radius: 11px;
-  font-size: 34px;
+  font-size: 30px;
   font-weight: 800;
 }
 
@@ -170,22 +170,22 @@ html, body {
   transform: translateY(-4px);
 }
 
-.tiles.guess .tile { width: 50px; height: 58px; font-size: 30px; }
+.tiles.guess .tile { width: 44px; height: 50px; font-size: 26px; }
 .tiles.guess .tile.empty {
   background: #1d2c4f;
   border-style: dashed;
   color: #5f74a3;
 }
 
-#moves-line { font-size: 16.5px; margin: 10px 0 8px; }
+#moves-line { font-size: 15.5px; margin: 7px 0 6px; }
 
 #feedback {
-  min-height: 52px;
-  font-size: 18.5px;
+  min-height: 44px;
+  font-size: 17.5px;
   font-weight: 600;
   line-height: 1.35;
   max-width: 640px;
-  margin: 10px auto 4px;
+  margin: 7px auto 3px;
 }
 
 #feedback.ok { color: #57d992; }
@@ -195,7 +195,7 @@ html, body {
   position: relative;
   max-width: 520px;
   height: 22px;
-  margin: 8px auto 14px;
+  margin: 6px auto 10px;
   background: #1d2c4f;
   border: 1px solid #2b3d63;
   border-radius: 999px;
@@ -245,14 +245,14 @@ button:disabled { opacity: 0.45; cursor: default; }
   flex-direction: column;
   align-items: center;
   gap: 6px;
-  margin-top: 16px;
+  margin-top: 10px;
 }
 
 .key-row { display: flex; gap: 6px; }
 
 .key {
-  width: 44px;
-  height: 46px;
+  width: 40px;
+  height: 40px;
   padding: 0;
   font-size: 18px;
   border-radius: 9px;

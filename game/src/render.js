@@ -11,7 +11,7 @@ const KEY_ROWS = ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM'];
 
 /** The snowball's diameter in pixels for a word of this length. */
 function ballSize(length) {
-  return 44 + (length - 3) * 17;
+  return 34 + (length - 3) * 11;
 }
 
 function chainTrailHtml(chain, markCurrent) {
