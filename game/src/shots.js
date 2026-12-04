@@ -14,8 +14,8 @@ function playGuesses(run, guesses) {
 
 /**
  * Set `run` to the named scene. start is the title screen; play is
- * the AND snowball just grown to STRAND, mid-run; feedback is the
- * same snowball after a refused guess; end is a finished run with
+ * the EAT snowball at its branching first step, mid-run; feedback is
+ * the same snowball after a refused guess; end is a finished run with
  * all three chains complete.
  */
 export function stageShot(name, run) {
@@ -25,30 +25,33 @@ export function stageShot(name, run) {
     run.state.score = 0;
     return;
   }
-  run.state.seeds = ['AND', 'SIN', 'PAN'];
-  run.state.snowballIndex = 0;
-  run.state.chain = ['AND'];
-  run.state.score = 0;
+  run.state.seeds = ['PAN', 'EAT', 'SIN'];
+  run.state.snowballIndex = 1;
+  run.state.chain = ['EAT'];
+  run.state.score = 600;
   run.state.lives = 3;
   run.state.hintsLeft = 3;
   run.state.screen = 'play';
 
   if (name === 'play') {
-    playGuesses(run, ['SAND', 'STAND', 'STRAND']);
-    run.state.guess = 'STRAN';
+    // EAT branches seven ways here and three of them melt, so the
+    // frame shows a real choice with a real risk, mid-typing.
+    run.state.guess = 'BEA';
     run.state.secondsLeft = 52;
     return;
   }
   if (name === 'feedback') {
-    playGuesses(run, ['SAND']);
-    run.state.guess = 'SANED';
+    run.state.guess = 'EATT';
     run.submitGuess();
-    run.state.guess = 'SANED';
+    run.state.guess = 'EATT';
     run.state.secondsLeft = 38;
     return;
   }
   // end: finish all three snowballs along their seed chains.
-  playGuesses(run, ['SAND', 'STAND', 'STRAND', 'STRANDS']);
-  playGuesses(run, ['SING', 'STING', 'STRING', 'STRINGS']);
-  playGuesses(run, ['PLAN', 'PLANE', 'PLANET', 'PLANETS']);
+  run.state.snowballIndex = 0;
+  run.state.chain = ['PAN'];
+  run.state.score = 0;
+  playGuesses(run, ['PLAN', 'PLANT', 'PLANET', 'PLANETS']);
+  playGuesses(run, ['BEAT', 'BEAST', 'BREAST', 'BREASTS']);
+  playGuesses(run, ['SING', 'SINGE', 'SINGER', 'SINGERS']);
 }

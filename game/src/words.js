@@ -5,9 +5,11 @@
 // AND -> SAND -> STAND -> STRAND -> STRANDS, SIN -> SING -> STING ->
 // STRING -> STRINGS, PAN -> PLAN -> PLANE -> PLANET -> PLANETS,
 // TEA -> TEAM -> STEAM -> STREAM -> STREAMS, RAN -> RAIN -> TRAIN ->
-// STRAIN -> STRAINS, PIN -> PINT -> PRINT -> SPRINT -> SPRINTS and
-// BAT -> BEAT -> BEAST -> BREAST -> BREASTS. Branching words such as
-// BAND, BLAND and HANDS are real growths too, but some of them melt:
+// STRAIN -> STRAINS, PIN -> PINT -> PRINT -> SPRINT -> SPRINTS,
+// BAT -> BEAT -> BEAST -> BREAST -> BREASTS, CAT -> CAST -> CASTLE ->
+// CASTLES and EAR -> HEAR -> HEART -> HEARTH -> HEARTHS. Branching
+// words such as BAND, BLAND and HANDS are real growths too, but
+// some of them melt:
 // no growth in this dictionary carries them to seven letters, so the
 // player has to choose a path that stays alive. Only common words
 // are listed, so a player is never asked to know an obscure one.
@@ -62,54 +64,60 @@ export const WORDS_BY_LENGTH = {
     'ZIP', 'ZIT', 'ZOO',
   ],
   4: [
-    'BAIT', 'BAND', 'BATH', 'BATS', 'BEAT', 'BEET', 'BELT', 'BENT', 'BEST',
-    'BETA', 'BOAT', 'BRAN', 'BRAT', 'EAST', 'EATS', 'HAND', 'HEAT', 'LAND',
-    'MEAT', 'PAIN', 'PANE', 'PANG', 'PANS', 'PEAT', 'PINE', 'PING', 'PINK',
-    'PINS', 'PINT', 'PLAN', 'RAIN', 'RANG', 'RANK', 'RANT', 'SAME', 'SAND',
-    'SCAM', 'SEAL', 'SEAM', 'SEAR', 'SEAS', 'SEAT', 'SECT', 'SENT', 'SETS',
-    'SIGN', 'SINE', 'SING', 'SINK', 'SINS', 'SKIN', 'SLAM', 'SPAN', 'SPAM',
-    'SPIN', 'SWAM', 'TEAK', 'TEAL', 'TEAM', 'TEAR', 'TEAS', 'TINE', 'TING',
-    'TINS', 'TINT', 'WAND',
+    'BAIT', 'BAND', 'BATH', 'BATS', 'BEAR', 'BEAT', 'BEET', 'BELT',
+    'BENT', 'BEST', 'BETA', 'BOAT', 'BRAN', 'BRAT', 'CAST', 'CATS',
+    'COAT', 'EAST', 'EATS', 'FEAR', 'GEAR', 'HAND', 'HEAR', 'HEAT',
+    'LAND', 'MEAT', 'PAIN', 'PANE', 'PANG', 'PANS', 'PEAT', 'PINE',
+    'PING', 'PINK', 'PINS', 'PINT', 'PLAN', 'RAIN', 'RANG', 'RANK',
+    'RANT', 'REAR', 'SAME', 'SAND', 'SCAM', 'SEAL', 'SEAM', 'SEAR',
+    'SEAS', 'SEAT', 'SECT', 'SENT', 'SETS', 'SIGN', 'SINE', 'SING',
+    'SINK', 'SINS', 'SKIN', 'SLAM', 'SPAM', 'SPAN', 'SPIN', 'SWAM',
+    'TEAK', 'TEAL', 'TEAM', 'TEAR', 'TEAS', 'TINE', 'TING', 'TINS',
+    'TINT', 'WAND', 'WEAR',
   ],
   5: [
-    'BAITS', 'BANDS', 'BATHS', 'BATHE', 'BASTE', 'BEAST', 'BEATS', 'BEETS',
-    'BELTS', 'BETAS', 'BLAND', 'BLEAT', 'BLOAT', 'BOATS', 'BRAND', 'BRATS',
-    'BRAIN', 'CRANK', 'DRANK', 'DRAIN', 'FEAST', 'FRANK', 'GLAND', 'GRAIN',
-    'GRANT', 'HANDS', 'HEATH', 'HEATS', 'LANDS', 'LEAST', 'MEATS', 'PAINS',
-    'PAINT', 'PANEL', 'PANES', 'PANGS', 'PANSY', 'PEATS', 'PEATY', 'PINES',
-    'PINGS', 'PINKS', 'PINTS', 'PLAIN', 'PLANE', 'PLANK', 'PLANS', 'PLANT',
-    'PLEAT', 'PLINK', 'PRANK', 'PRINT', 'RAINS', 'RAINY', 'RANGE', 'RANKS',
-    'RANTS', 'SANDS', 'SCAMS', 'SCENT', 'SCRAM', 'SEALS', 'SEAMS', 'SEARS',
-    'SEATS', 'SECTS', 'SHAME', 'SIGNS', 'SINEW', 'SINES', 'SINGE', 'SINGS',
-    'SINKS', 'SKINS', 'SLAMS', 'SLING', 'SMEAR', 'SPANS', 'SPAWN', 'SPEAR',
-    'SPENT', 'SPINE', 'SPINS', 'STAND', 'STEAK', 'STEAL', 'STEAM', 'STING',
-    'STINT', 'SWAMP', 'SWING', 'TEAKS', 'TEALS', 'TEAMS', 'TEARS', 'TEARY',
-    'TEASE', 'TINES', 'TINGE', 'TINGS', 'TINTS', 'TRAIN', 'TWINE', 'WANDS',
-    'WHEAT', 'YEAST',
+    'BAITS', 'BANDS', 'BASTE', 'BATHE', 'BATHS', 'BEARD', 'BEARS', 'BEAST',
+    'BEATS', 'BEETS', 'BELTS', 'BETAS', 'BLAND', 'BLEAT', 'BLOAT', 'BOATS',
+    'BRAIN', 'BRAND', 'BRATS', 'CASTE', 'CASTS', 'COAST', 'COATS', 'CRANK',
+    'DRAIN', 'DRANK', 'FEARS', 'FEAST', 'FRANK', 'GEARS', 'GLAND', 'GRAIN',
+    'GRANT', 'HANDS', 'HEARS', 'HEART', 'HEATH', 'HEATS', 'LANDS', 'LEAST',
+    'MEATS', 'PAINS', 'PAINT', 'PANED', 'PANEL', 'PANES', 'PANGS', 'PANSY',
+    'PEATS', 'PEATY', 'PINES', 'PINGS', 'PINKS', 'PINTS', 'PLAIN', 'PLANE',
+    'PLANK', 'PLANS', 'PLANT', 'PLEAT', 'PLINK', 'PRANK', 'PRINT', 'RAINS',
+    'RAINY', 'RANGE', 'RANKS', 'RANTS', 'REARS', 'SANDS', 'SCAMP', 'SCAMS',
+    'SCENT', 'SCRAM', 'SEALS', 'SEAMS', 'SEARS', 'SEATS', 'SECTS', 'SHAME',
+    'SIGNS', 'SINES', 'SINEW', 'SINGE', 'SINGS', 'SINKS', 'SKINS', 'SLAMS',
+    'SLING', 'SMEAR', 'SPANS', 'SPAWN', 'SPEAR', 'SPENT', 'SPINE', 'SPINS',
+    'STAND', 'STEAK', 'STEAL', 'STEAM', 'STING', 'STINT', 'SWAMP', 'SWEAR',
+    'SWING', 'TEAKS', 'TEALS', 'TEAMS', 'TEARS', 'TEARY', 'TEASE', 'TINES',
+    'TINGE', 'TINGS', 'TINTS', 'TRAIN', 'TWINE', 'WANDS', 'WEARS', 'WHEAT',
+    'YEAST',
   ],
   6: [
-    'BASTED', 'BASTES', 'BATHED', 'BATHES', 'BEASTS', 'BLEATS', 'BLOATS',
-    'BRANDS', 'BRAINS', 'BREAST', 'CRANKS', 'DRAINS', 'FEASTS', 'FRANKS',
-    'GLANDS', 'GRAINS', 'GRANGE', 'GRANTS', 'HEATHS', 'PAINTS', 'PANELS',
-    'PLAINS', 'PLANES', 'PLANET', 'PLANKS', 'PLANTS', 'PLEATS', 'PLINKS',
-    'PRANKS', 'PRINTS', 'RANGED', 'RANGES', 'SCENTS', 'SCRAMS', 'SCREAM',
-    'SHAMES', 'SINEWS', 'SINGED', 'SINGES', 'SLINGS', 'SMEARS', 'SPAWNS',
-    'SPEARS', 'SPINES', 'SPRINT', 'STANDS', 'STEAKS', 'STEALS', 'STEAMS',
-    'STINGS', 'STINGY', 'STINTS', 'STRAIN', 'STRAND', 'STREAK', 'STREAM',
-    'STRING', 'SWAMPS', 'SWINGS', 'TEASED', 'TEASES', 'TINGED', 'TINGES',
-    'TRAINS', 'TWINES', 'WHEATS', 'YEASTS', 'YEASTY',
+    'BASTED', 'BASTES', 'BATHED', 'BATHER', 'BATHES', 'BEARDS', 'BEASTS', 'BLEATS',
+    'BLOATS', 'BRAINS', 'BRANDS', 'BREAST', 'CASTES', 'CASTLE', 'COASTS', 'CRANKS',
+    'DRAINS', 'FEASTS', 'FRANKS', 'GLANDS', 'GRAINS', 'GRANGE', 'GRANTS', 'HEARTH',
+    'HEARTS', 'HEATHS', 'PAINTS', 'PANELS', 'PLAINS', 'PLANED', 'PLANER', 'PLANES',
+    'PLANET', 'PLANKS', 'PLANTS', 'PLEATS', 'PLINKS', 'PRANKS', 'PRINTS', 'RANGED',
+    'RANGER', 'RANGES', 'SCAMPS', 'SCENTS', 'SCRAMS', 'SCREAM', 'SHAMES', 'SINEWS',
+    'SINGED', 'SINGER', 'SINGES', 'SLINGS', 'SMEARS', 'SPAWNS', 'SPEARS', 'SPINES',
+    'SPRINT', 'STANDS', 'STEAKS', 'STEALS', 'STEAMS', 'STINGS', 'STINGY', 'STINTS',
+    'STRAIN', 'STRAND', 'STREAK', 'STREAM', 'STRING', 'SWAMPS', 'SWEARS', 'SWINGS',
+    'TEASED', 'TEASES', 'TINGED', 'TINGES', 'TRAINS', 'TWINES', 'WHEATS', 'YEASTS',
+    'YEASTY',
   ],
   7: [
-    'BREASTS', 'GRANGES', 'PLANETS', 'SCREAMS', 'SPRINTS', 'STRAINS',
-    'STRANDS', 'STREAKS', 'STREAMS', 'STRINGS',
+    'BATHERS', 'BREASTS', 'CASTLES', 'GRANGES', 'HEARTHS', 'PLANERS', 'PLANETS', 'RANGERS',
+    'SCREAMS', 'SINGERS', 'SPRINTS', 'STRAINS', 'STRANDS', 'STREAKS', 'STREAMS', 'STRINGS',
+    'STRINGY',
   ],
 };
 
 /** The three-letter seeds a snowball can start from. Every seed has at
  * least one path in this dictionary that reaches seven letters. */
 export const SEEDS = [
-  'AND', 'BAT', 'BET', 'EAT', 'PAN', 'PIN', 'RAN', 'SAM', 'SEA', 'SIN',
-  'TEA', 'TIN',
+  'AND', 'BAT', 'BET', 'CAT', 'EAT', 'EAR', 'PAN', 'PIN', 'RAN', 'SAM',
+  'SEA', 'SIN', 'TEA', 'TIN',
 ];
 
 /** The length a snowball must reach to be complete. */
